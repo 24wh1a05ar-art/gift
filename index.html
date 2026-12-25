@@ -52,15 +52,15 @@
 <body>
 <div class="snow" id="snow"></div>
 <main class="wrap">
-  <div class="eyebrow">A Christmas surprise for Ajay</div>
+  <div class="eyebrow">A few words from my heart</div>
   <h1>Merry<br>Christmas!</h1>
-  <p class="subtitle">A little surprise for you. Open it when you're ready…</p>
+  <p class="subtitle">Some things are better expressed through words. So here's something I wanted to tell you.</p>
   <div class="divider"></div>
   <div class="tree" aria-label="Christmas tree">🎄</div>
   <div class="lights">✦　✨　✦　✨　✦</div>
-  <p class="hint">Ajay, there's something I wanted to tell you…</p>
-  <span class="gift" id="gift">🎁</span>
-  <button id="openBtn" type="button">Tap to open your Christmas surprise 🎁</button>
+  <p class="hint">Ajay, take a moment and read this…</p>
+ <span class="gift" id="gift">💌</span>
+  <button id="openBtn" type="button">Read my message ❤️</button>
 
   <section class="card" id="card" aria-live="polite">
     <h2>Ajay, before the wishes… ❤️</h2>
@@ -107,21 +107,39 @@
       I may scold you sometimes, and my words may sound harsh, but I never
       mean to hurt you. I might even get a little jealous sometimes — after
       all, you're my friend! I may fight with you or tease you, but don't
-      take everything seriously. Just adjust with me and keep this friendship
-      going. That's all I want.
+      take everything seriously. Just keep adjusting with me, tolerate my silly fights, and stay the same friend you've always been. That's all I ask.
     </p>
+        <div class="divider"></div>
+    <h2>And one thing I want you to remember… ❤️</h2>
+    <p class="message">
+      Whatever situation life puts you in, whether it's your happiest moment
+      or your hardest day, I'll be there for you.
+      <br><br>
+      When you achieve something, I'll be happy for you.
+      When things don't go as planned, I'll be there to listen.
+      When you feel low, don't think that you're alone.
+      You can always talk to me, share anything with me, or simply be yourself.
+      <br><br>
+      You don't have to face every situation alone. No matter how life changes
+      or where we end up, I'll always be there as a friend.
+      <br><br>
+      Just remember, you have one person who will always wish the best for you.
+    </p>
+
     <div class="divider"></div>
     <h2>Merry Christmas, Ajay! 🎄</h2>
-    <p class="message">
-      I wish you lots of happiness, good health, success and countless reasons
-      to smile. And one last thing: I hope I'll still be your friend for every
-      Christmas you're going to celebrate in the future.
-      <br><br>
-      Let's keep making memories. Merry Christmas!
-    </p>
-    <div class="signature">YOUR FRIEND, ALWAYS ❤️</div>
-  </section>
-  <p class="tiny">Made with care, memories and a little Christmas spirit. ❤️</p>
+<p class="message">
+  I wish you lots of happiness, good health, success and countless reasons
+  to smile. And one last thing: I hope I'll still be your friend for every
+  Christmas you're going to celebrate in the future.
+  <br><br>
+  Let's keep making memories. Merry Christmas!
+  <br><br>
+  No matter how many Christmases pass, I hope our friendship remains just the same. ❤️
+</p>
+<div class="signature">YOUR FRIEND, ALWAYS ❤️</div>
+</section>
+<p class="tiny">Made with care, memories and a little Christmas spirit. ❤️</p>
 </main>
 <script>
   const snow = document.getElementById('snow');
@@ -135,7 +153,7 @@
     snow.appendChild(f);
   }
   document.getElementById('openBtn').addEventListener('click',()=>{
-    document.getElementById('gift').textContent='🎊';
+    document.getElementById('gift').textContent='❤️';
     document.getElementById('card').classList.add('show');
     document.getElementById('openBtn').textContent='Your surprise is open ❤️';
     document.getElementById('openBtn').disabled=true;
