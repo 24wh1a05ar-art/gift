@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b18">
+<title>A Little Christmas Surprise 🎄</title>
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; min-height:100vh; overflow-x:hidden; color:#fff8e9;
+    font-family:Georgia,"Times New Roman",serif;
+    background:radial-gradient(ellipse at 50% 0%,#174b3b 0%,#0b2b25 42%,#061714 100%);
+    text-align:center;
+  }
+  .snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+  .flake{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite}
+  @keyframes fall{to{transform:translateY(110vh) translateX(35px);opacity:.15}}
+  .wrap{width:min(100% - 32px,620px);margin:auto;padding:48px 0 54px;position:relative;z-index:2}
+  .eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#e8c978}
+  h1{font-size:clamp(2.6rem,11vw,5rem);line-height:1.02;margin:18px 0 12px;color:#ffe9b0;text-shadow:0 4px 24px #e5aa4b55}
+  .subtitle{font:15px/1.7 Arial,sans-serif;color:#d5e5d9;max-width:420px;margin:0 auto}
+  .divider{width:70px;height:2px;background:#d7b56c;margin:28px auto}
+  .tree{font-size:clamp(5rem,24vw,9rem);line-height:1.1;filter:drop-shadow(0 12px 20px #0006);animation:glow 2.8s ease-in-out infinite alternate}
+  @keyframes glow{from{filter:drop-shadow(0 0 8px #e7c76a55)}to{filter:drop-shadow(0 0 25px #e7c76aaa)}}
+  .hint{font:13px Arial,sans-serif;color:#e8d9b5;margin:10px 0 18px}
+  button{
+    border:1px solid #f1d99b;background:linear-gradient(135deg,#f4d995,#c99c4c);
+    color:#18372c;border-radius:999px;padding:15px 26px;font-weight:bold;font-size:15px;
+    box-shadow:0 8px 25px #0004;cursor:pointer;transition:transform .2s
+  }
+  button:active{transform:scale(.96)}
+  .gift{font-size:4.8rem;display:block;margin:0 auto 8px;animation:bob 2s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(-9px)}}
+  .card{
+    display:none;margin:30px auto 0;padding:28px 22px;border:1px solid #d9bd7b66;
+    border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff06);
+    box-shadow:0 15px 45px #0003;backdrop-filter:blur(8px);animation:appear .8s ease both
+  }
+  .card.show{display:block}
+  @keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+  .card h2{font-size:clamp(1.8rem,7vw,2.6rem);color:#ffe7a8;margin:0 0 16px}
+  .message{font:16px/1.85 Arial,sans-serif;color:#f0eee2}
+  .quote{font-style:italic;font-size:1.15rem;line-height:1.65;color:#f6d995;margin:24px 0 8px}
+  .signature{margin-top:25px;color:#e8c978;font:14px Arial,sans-serif;letter-spacing:1px}
+  .tiny{font:12px Arial,sans-serif;color:#a9c2b4;margin-top:35px}
+  .lights{font-size:1.3rem;letter-spacing:8px;margin:25px 0;color:#f6d995}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main class="wrap">
+  <div class="eyebrow">A Christmas surprise for Ajay</div>
+  <h1>Merry<br>Christmas!</h1>
+  <p class="subtitle">A little surprise for you. Open it when you're ready…</p>
+  <div class="divider"></div>
+  <div class="tree" aria-label="Christmas tree">🎄</div>
+  <div class="lights">✦　✨　✦　✨　✦</div>
+  <p class="hint">Ajay, there's something I wanted to tell you…</p>
+  <span class="gift" id="gift">🎁</span>
+  <button id="openBtn" type="button">Tap to open your Christmas surprise 🎁</button>
+
+  <section class="card" id="card" aria-live="polite">
+    <h2>Ajay, before the wishes… ❤️</h2>
+    <p class="message">
+      Do you remember where our friendship actually started? It was in 6th class.
+      At first, we were just friends, but as the days passed, we became closer.
+      Those two years were full of games, little fights, laughter and so many
+      moments with our friends. And honestly, the gang we had is something I
+      will always be thankful for. I don't think I would have made so many
+      wonderful friends if it wasn't for you.
+    </p>
+    <div class="divider"></div>
+    <h2>And then came 8th class…</h2>
+    <p class="message">
+      We got separated into two sections, but our friendship never stopped.
+      We still talked every day, and I think we actually became even closer
+      after that. That NMMS exam room gave us so many memories. Whenever I
+      think about those days, the first person who comes to my mind is you.
+      Our auto journeys were never just about reaching the exam centre;
+      they were about making more and more memories. And that skit…
+      whenever I remember it, I still get a smile on my face. Those moments
+      are truly unforgettable.
+    </p>
+    <div class="divider"></div>
+    <h2>School days we can't get back</h2>
+    <p class="message">
+      I know many of our friends were happy about the corona holidays, but
+      when I look back, I feel we missed so many chances to create memories
+      together. That's how we finished 9th and entered 10th. And somehow,
+      even studying for our 10th exams never felt too difficult because we
+      enjoyed those days too.
+      <br><br>
+      After 10th, we went to different colleges. I always missed your company:
+      the laughs, the fights, the smiles and all those little things.
+      They are some of the best memories of my life, and I will never forget them.
+    </p>
+    <div class="divider"></div>
+    <h2>One small request…</h2>
+    <p class="message">
+      I'm really happy that we're talking and staying in touch now.
+      And I have just one request: please bear with me and keep me in your
+      life as a friend forever.
+      <br><br>
+      I may scold you sometimes, and my words may sound harsh, but I never
+      mean to hurt you. I might even get a little jealous sometimes — after
+      all, you're my friend! I may fight with you or tease you, but don't
+      take everything seriously. Just adjust with me and keep this friendship
+      going. That's all I want.
+    </p>
+    <div class="divider"></div>
+    <h2>Merry Christmas, Ajay! 🎄</h2>
+    <p class="message">
+      I wish you lots of happiness, good health, success and countless reasons
+      to smile. And one last thing: I hope I'll still be your friend for every
+      Christmas you're going to celebrate in the future.
+      <br><br>
+      Let's keep making memories. Merry Christmas!
+    </p>
+    <div class="signature">YOUR FRIEND, ALWAYS ❤️</div>
+  </section>
+  <p class="tiny">Made with care, memories and a little Christmas spirit. ❤️</p>
+</main>
+<script>
+  const snow = document.getElementById('snow');
+  for(let i=0;i<42;i++){
+    const f=document.createElement('span');
+    f.className='flake'; f.textContent=Math.random()>.5?'❄':'·';
+    f.style.left=Math.random()*100+'%';
+    f.style.fontSize=(10+Math.random()*13)+'px';
+    f.style.animationDuration=(6+Math.random()*9)+'s';
+    f.style.animationDelay=(-Math.random()*12)+'s';
+    snow.appendChild(f);
+  }
+  document.getElementById('openBtn').addEventListener('click',()=>{
+    document.getElementById('gift').textContent='🎊';
+    document.getElementById('card').classList.add('show');
+    document.getElementById('openBtn').textContent='Your surprise is open ❤️';
+    document.getElementById('openBtn').disabled=true;
+    document.getElementById('card').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+</script>
+</body>
+</html>
